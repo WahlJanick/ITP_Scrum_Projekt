@@ -1,68 +1,70 @@
-# \# ITP – Scrum-Projekt
+\# ITP – Scrum-Projekt
 
-# 
 
-# \## HTL-Parken
 
-# 
+\## HTL-Parken
 
-# \### Allgemeine Informationen
 
-# 
 
-# | Eigenschaft | Beschreibung |
+\### Allgemeine Informationen
 
-# |---|---|
 
-# | Projektname | HTL-Parken |
 
-# | Gegenstand | ITP |
+| Eigenschaft | Beschreibung |
 
-# | Klasse | 4AHIT |
+|---|---|
 
-# | Schuljahr | 2026/27 |
+| Projektname | HTL-Parken |
 
-# | Projektmethode | Scrum |
+| Gegenstand | ITP |
 
-# | Anzahl der Sprints | 3 |
+| Klasse | 4AHIT |
 
-# 
+| Schuljahr | 2026/27 |
 
-# \### Scrum-Team
+| Projektmethode | Scrum |
 
-# 
+| Anzahl der Sprints | 3 |
 
-# | Mitglied | Rolle |
 
-# |---|---|
 
-# | Janick Wahl | Scrum Master |
+\### Scrum-Team
 
-# | Michael Windhager | Product Owner |
 
-# | Christoph Wenger | Developer |
 
-# 
+| Mitglied | Rolle |
 
-# \### Werkzeuge
+|---|---|
 
-# 
+| Janick Wahl | Scrum Master |
 
-# | Werkzeug | Verwendungszweck |
+| Michael Windhager | Product Owner |
 
-# |---|---|
+| Christoph Wenger | Developer |
 
-# | Trello | Projektplanung und Aufgabenverwaltung |
 
-# | GitHub | Versionsverwaltung und Projektdokumentation |
 
-# 
+\### Werkzeuge
 
-# \### Projektlinks
 
-# 
 
-# \- \[Trello-Board](https://trello.com/b/tXmvl0PG/itpscrumprojekt)
+| Werkzeug | Verwendungszweck |
 
-# \- GitHub-Repository: \*Link ergänzen\*
+|---|---|
+
+| Trello | Projektplanung und Aufgabenverwaltung |
+
+| GitHub | Versionsverwaltung und Projektdokumentation |
+
+
+
+\### Projektlinks
+
+
+
+\- \[Trello-Board](https://trello.com/b/tXmvl0PG/itpscrumprojekt)
+
+\- GitHub-Repository: \*Link ergänzen\*
+
+
 
