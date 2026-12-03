@@ -1,49 +1,24 @@
-# HTL Parken
+# ITP – Scrum-Projekt
 
-Ordnerstruktur für das bestehende Repository `ITP_SPRINT_PROJEKT`.
+## HTL-Parken
 
-Das ZIP separat entpacken und die sieben nummerierten Ordner in das bestehende Repository kopieren. Eine vorhandene README.md beibehalten; diese Checkliste kann daraus übernommen werden.
+### Allgemeine Informationen
 
-Die Dateien unten sind Soll-Dateien, keine mitgelieferten Dokumente. Vorhandene Quelldateien wie Markdown nicht als PDF umbenennen, sondern bei Bedarf separat exportieren.
+| Eigenschaft | Beschreibung |
+|---|---|
+| Projektname | HTL-Parken |
+| Gegenstand | ITP |
+| Klasse | 4AHIT |
+| Schuljahr | 2026/27 |
+| Projektmethode | Scrum |
+| Anzahl der Sprints | 3 |
 
-## Abgabe-Checkliste
+### Werkzeuge
 
-### 01_Organisation
+| Werkzeug | Verwendungszweck |
+|---|---|
+| Trello | Projektplanung und Aufgabenverwaltung |
 
-- [ ] `Scrum_Rollen.pdf`
-- [ ] `Werkzeugauswahl.pdf`
+### Projektlinks
 
-### 02_Anforderungen
-
-- [ ] `Produktvision.pdf`
-- [ ] `Stakeholderanalyse.pdf`
-- [ ] `Anforderungsanalyse.pdf`
-- [ ] `Loesungskonzept.pdf`
-
-### 03_Scrum
-
-- [ ] `Product_Backlog.pdf`
-- [ ] `Definition_of_Done.pdf`
-- [ ] `Aufwandsschaetzung.pdf`
-- [ ] `Sprintplanung.pdf`
-- [ ] `Scrum_Events.pdf`
-
-### 04_Sprints
-
-- [ ] `Sprint_1.pdf`
-- [ ] `Sprint_2.pdf`
-- [ ] `Sprint_3.pdf`
-
-### 05_Design
-
-- [ ] `Mockups.pdf`
-
-### 06_Reflexionen
-
-- [ ] `Reflexion_Person_1.pdf`
-- [ ] `Reflexion_Person_2.pdf`
-- [ ] `Reflexion_Person_3.pdf`
-
-### 07_Praesentation
-
-- [ ] `HTL_Parken.pptx`
+- [Trello-Board](https://trello.com/b/tXmvl0PG/itpscrumprojekt)
