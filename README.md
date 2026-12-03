@@ -18,8 +18,7 @@
 | Werkzeug | Verwendungszweck |
 |---|---|
 | Trello | Projektplanung und Aufgabenverwaltung |
-| ScrumPoker | Planning Poker |
+| [ScrumPoker](https://www.scrumpoker-online.org/de/) | Planning Poker |
 ### Projektlinks
 
 - [Trello-Board](https://trello.com/b/tXmvl0PG/itpscrumprojekt)
-- [ScrumPoker](https://www.scrumpoker-online.org/de/)
