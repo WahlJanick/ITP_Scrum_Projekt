@@ -1,70 +1,34 @@
-\# ITP – Scrum-Projekt
+# ITP – Scrum-Projekt
 
+## HTL-Parken
 
-
-\## HTL-Parken
-
-
-
-\### Allgemeine Informationen
-
-
+### Allgemeine Informationen
 
 | Eigenschaft | Beschreibung |
-
 |---|---|
-
 | Projektname | HTL-Parken |
-
 | Gegenstand | ITP |
-
 | Klasse | 4AHIT |
-
 | Schuljahr | 2026/27 |
-
 | Projektmethode | Scrum |
-
 | Anzahl der Sprints | 3 |
 
-
-
-\### Scrum-Team
-
-
+### Scrum-Team
 
 | Mitglied | Rolle |
-
 |---|---|
-
 | Janick Wahl | Scrum Master |
-
 | Michael Windhager | Product Owner |
-
 | Christoph Wenger | Developer |
 
-
-
-\### Werkzeuge
-
-
+### Werkzeuge
 
 | Werkzeug | Verwendungszweck |
-
 |---|---|
-
 | Trello | Projektplanung und Aufgabenverwaltung |
-
 | GitHub | Versionsverwaltung und Projektdokumentation |
 
+### Projektlinks
 
-
-\### Projektlinks
-
-
-
-\- \[Trello-Board](https://trello.com/b/tXmvl0PG/itpscrumprojekt)
-
-\- GitHub-Repository: \*Link ergänzen\*
-
-
-
+- [Trello-Board](https://trello.com/b/tXmvl0PG/itpscrumprojekt)
+- GitHub-Repository: *Link ergänzen*
