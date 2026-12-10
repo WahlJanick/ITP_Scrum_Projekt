@@ -22,3 +22,4 @@
 ### Projektlinks
 
 - [Trello-Board](https://trello.com/b/tXmvl0PG/itpscrumprojekt)
+- [Sprintplanung vor und nach CR-01](03_Scrum/Sprintplanung.md)

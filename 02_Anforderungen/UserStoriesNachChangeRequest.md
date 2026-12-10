@@ -1,73 +1,33 @@
-# User Stories – HTL-Parken
+# User Stories nach Change Request CR-01
 
-### P-01 · Parkplatzkarte
+Die folgenden Akzeptanzkriterien gelten für die Elternsprechtags-Demo. Unveränderte Stories und Schätzungen stehen in [UserStories.md](UserStories.md). Hintergrund und Definition of Done: [ChangeRequest.md](../Sprint_02/ChangeRequest.md).
 
-Als Person, die mit dem Auto zur HTL fährt, möchte ich die erlaubten Parkflächen auf einer Karte sehen, damit ich direkt eine geeignete Parkzone anfahren kann.
-
-### P-02 · Parkregeln nach Uhrzeit
-
-Als Lehrperson oder Schüler:in mit Nachmittagsunterricht möchte ich die Parkregeln für meine Ankunftszeit sehen, damit ich weiß, welche Flächen ich am Nachmittag nutzen darf.
-
-### P-03 · Stoßzeiten erkennen
-
-Als Person, die morgens zur HTL fährt, möchte ich sehen, wann die Parkplätze erfahrungsgemäß knapp sind, damit ich rechtzeitig eine Alternative einplanen kann.
-
-## Schüler:innen mit Auto
-
-### P-04 · Erlaubte Schülerparkplätze finden
-
-Als Schüler:in mit Auto möchte ich die Karte nach Flächen filtern, die ich als Schüler:in nutzen darf, damit ich nicht versehentlich auf einem Platz für Lehrpersonen parke.
-
-### P-05 · Fahrgemeinschaft finden
-
-Als Schüler:in mit Auto möchte ich über einen ungefähren Startort und eine Abfahrtszeit passende Fahrgemeinschaften finden, damit wir nicht zu dritt mit drei Autos zur HTL fahren.
-
-## Personalvertretung
-
-### P-06 · Reservierte Stellplätze erkennen
-
-Als Mitglied der Personalvertretung möchte ich sehen, welche Stellplätze zu welchen Zeiten für Lehrpersonen reserviert sind, damit diese verlässlich wissen, wo sie parken dürfen.
-
-## Schulwart
-
-### P-07 · Zufahrten und Lieferzone sichtbar machen
-
-Als Schulwart möchte ich Feuerwehrzufahrt und Lieferzone auf der Karte eindeutig als Bereiche ohne reguläre Parkmöglichkeit kennzeichnen können, damit sie freigehalten werden.
-
-### P-08 · Vorübergehende Sperren melden
-
-Als Schulwart möchte ich Parkflächen für einen bestimmten Zeitraum als gesperrt markieren können, damit niemand wegen einer Lieferung oder Baustelle umsonst dorthin fährt.
-
-## Direktion
+**Sprint 2: 16 SP** (P-08: 5, P-09: 5, P-10: 2, P-11: 3, P-15: 1). Davon entfallen **10 SP** auf die drei durch CR-01 geänderten Stories P-09 bis P-11.
 
 ### P-09 · Veranstaltungsregeln veröffentlichen
 
-Als Mitglied der Direktion möchte ich für Veranstaltungen wie den Elternsprechtag oder den Tag der offenen Tür zeitlich begrenzte Parkregeln veröffentlichen, damit sie von den Regeln für den normalen Schulbetrieb unterscheidbar sind.
+**Priorität:** Must · **Story Points:** 5
+
+- Die Direktion kann für den Elternsprechtag eine Startzeit, eine Endzeit und eigene Parkregeln hinterlegen.
+- Die Übersicht zeigt, wann die Sonderregeln gelten. Außerhalb dieses Zeitraums werden sie nicht als aktuell angezeigt.
+- Feuerwehrzufahrt und Lieferzone sind im Text als „Kein reguläres Parken“ gekennzeichnet. Die Sonderregeln sind auch ohne Farbcodes erkennbar.
 
 ### P-10 · Parkhinweise mit Gästen teilen
 
-Als Mitglied der Direktion möchte ich einen direkt teilbaren Link zu den Parkhinweisen einer Veranstaltung haben, damit Gäste die Anfahrt und erlaubte Ausweichplätze schon vor der Abfahrt kennen.
+**Priorität:** Must · **Story Points:** 2
 
-## Stadtgemeinde
+- Die Direktion kann einen Link zu den veröffentlichten Parkhinweisen kopieren.
+- Der Link öffnet am Handy ohne Anmeldung direkt die Hinweise zum Elternsprechtag mit Anfahrt und, sofern vorhanden, bestätigten Ausweichplätzen.
+- Alle Parkhinweise sind auch ohne Karte als Text lesbar. Links und Bedienelemente sind per Tastatur erreichbar und zeigen einen sichtbaren Fokus.
 
 ### P-11 · Geprüfte Ausweichparkplätze anzeigen
 
-Als zuständige Person der Stadtgemeinde möchte ich, dass die Website bestätigte öffentliche Ausweichparkplätze samt geltenden Parkregeln empfiehlt, damit bei vollen Schulparkplätzen weniger Autos in den Wohnstraßen nach einem Platz suchen.
+**Priorität:** Must · **Story Points:** 3
 
-### P-12 · Fußweg von der Bushaltestelle zeigen
+- Empfohlen werden nur von der Gemeinde bestätigte Ausweichparkplätze. Jeder Eintrag nennt Lage, erlaubte Zeiten und bekannte Einschränkungen.
+- Die Allee wird beim Elternsprechtag nicht als Parkoption angezeigt.
+- Wenn keine Ausweichplätze bestätigt sind, steht das ausdrücklich in der Übersicht. Beispieldaten in der Demo sind als solche gekennzeichnet.
 
-Als zuständige Person der Stadtgemeinde möchte ich, dass die Website die nächstgelegene Bushaltestelle und den Fußweg zur HTL zeigt, damit Besucher:innen die Anreise ohne Auto einplanen können.
+P-08 und P-15 bleiben in Sprint 2; ihre Akzeptanzkriterien ändern sich nicht.
 
-## Datenschutz
-
-### P-13 · Parkinfos ohne Anmeldung abrufen
-
-Als datenschutzverantwortliche Person möchte ich, dass die öffentliche Karte und die Parkhinweise ohne Konto zugänglich sind, damit dafür keine personenbezogenen Daten nötig sind.
-
-### P-14 · Wohnadressen bei Fahrgemeinschaften schützen
-
-Als datenschutzverantwortliche Person möchte ich, dass Fahrgemeinschaften nur einen Ortsteil oder öffentlichen Treffpunkt angeben können und keine Wohnadresse, damit private Wohnorte nicht offengelegt werden.
-
-### P-15 · Keine Kennzeichen erfassen
-
-Als datenschutzverantwortliche Person möchte ich, dass die Website keine Kennzeichen abfragt oder speichert, damit Fahrzeuge nicht einzelnen Personen zugeordnet werden können.
+**Sprint 3: 17 SP** (P-03: 2, P-05: 13, P-12: 2). P-05 war bereits vor CR-01 mit Priorität **Could** für Sprint 3 eingeplant. P-03 und P-12 kamen durch die Verschiebung aus Sprint 2 dazu. Allee- und E-Ladeplätze bleiben zur Klärung im Product Backlog.
