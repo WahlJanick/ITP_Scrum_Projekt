@@ -1,23 +1,28 @@
-# HTL-Parken: Sprint Review
+# HTL-Parken: Sprint Review – Sprint 1
 
-Sprint 1 · Planungsstand vom 03.12.2026
+*Fiktives Beispiel auf Basis des Trello-Stands.*
 
-## Sprintziel
+### Was ist fertig?
 
-Wir wollten eine einfache Parkplatzkarte für die HTL planen. Schüler:innen und Lehrpersonen sollen am Handy erkennen können, wo sie parken dürfen.
+Unser Ziel war, die Grundlagen für HTL-Parken zu schaffen. Wir haben das Trello-Board und das GitHub-Repository eingerichtet, 15 User Stories gesammelt und priorisiert und eine Definition of Done festgehalten.
 
-## Was ist fertig?
+In Trello stehen sechs Storys unter **Done-Sprint 1**. Damit ist ihr Planungsstand gemeint. Eine fertige Website gibt es noch nicht.
 
-Wir haben das GitHub-Repository und das Trello-Board eingerichtet und User Stories auf dem Board gesammelt. Die Parkplatzkarte (P-01) wurde für den Sprint eingeplant und mit 5 Story Points geschätzt.
+| Story | Was wir geplant haben |
+| --- | --- |
+| P-01 | Karte mit erlaubten Parkflächen |
+| P-02 | Parkregeln für die gewählte Ankunftszeit |
+| P-04 | Filter für erlaubte Schülerparkplätze |
+| P-06 | Anzeige reservierter Stellplätze für Lehrpersonen |
+| P-07 | Kennzeichnung von Feuerwehrzufahrt und Lieferzone |
+| P-13 | Karte und Parkhinweise ohne Anmeldung |
 
-Das Ergebnis dieser Unterrichtseinheit ist der Planungsstand. Eine funktionsfähige Parkplatzkarte oder Website wurde nicht umgesetzt.
+### Was zeigen wir dem Kunden?
 
-## Was zeigen wir dem Kunden?
+Wir zeigen das Trello-Board und erklären die Karte an einem Beispiel: Eine Schülerin kommt am Nachmittag zur HTL. Sie soll ohne Anmeldung sehen können, wo sie zu dieser Zeit parken darf. Die Feuerwehrzufahrt wird nicht als Parkplatz angezeigt.
 
-Wir zeigen das Trello-Board mit dem Sprintziel und der Karte P-01. Als Beispiel erklären wir, woran man die fertige Karte erkennt: Sie ist am Handy lesbar und zeigt nur bestätigte Parkflächen. Wir fragen nach, welche Flächen für Schüler:innen und welche für Lehrpersonen freigegeben sind.
+Ein mögliches Kundenfeedback wäre: „Zeigt bitte nur Flächen an, die wirklich freigegeben sind. Bei reservierten Plätzen muss klar sein, für wen sie sind und wann die Reservierung gilt.“
 
-## Was bleibt offen?
+### Was bleibt offen?
 
-P-01 kommt als offene Umsetzungsstory ins Product Backlog zurück. Vor der Umsetzung müssen die erlaubten Flächen und die jeweiligen Nutzergruppen geklärt sein. Weitere Funktionen wie Parkregeln nach Uhrzeit bleiben ebenfalls im Product Backlog.
-
-*Grundlage: Sprint-1-Planung und Arbeitsauftrag „Scrum-Projekt – Sprint 2“, Folien 2 und 4.*
+Wir müssen noch klären, welche Flächen zu welchen Zeiten für Schüler:innen und Lehrpersonen erlaubt sind. Im Export haben die sechs Karten noch keine Checkliste mit Akzeptanzkriterien. Die ergänzen wir direkt auf den Karten. Die neun übrigen Storys bleiben im Product Backlog, zum Beispiel die Ausweichparkplätze und die vorübergehenden Sperren.

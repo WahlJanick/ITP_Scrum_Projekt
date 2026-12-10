@@ -1,21 +1,16 @@
-# HTL-Parken: Sprint Retrospektive
+# HTL-Parken: Sprint Retrospektive – Sprint 1
 
-Sprint 1 · Rückblick auf unsere Zusammenarbeit
+*Fiktives Beispiel auf Basis des Trello-Stands.*
 
-## Was lief gut?
+### Was lief gut?
 
-Mit Trello und GitHub hatten wir einen gemeinsamen Ort für Aufgaben und Dokumente. Die Wünsche für die Park-Website waren als einzelne User Stories sichtbar. Mit der Parkplatzkarte hatten wir ein konkretes Beispiel, an dem wir die nächsten Schritte erklären konnten.
+Mit Trello und GitHub hatten wir einen gemeinsamen Ort für Aufgaben und Dokumente. Durch die Priorisierung war klarer, welche Funktionen für die Karte wichtig sind. Die sechs besprochenen Storys sind am Board gesammelt und leicht zu finden.
 
-## Was lief weniger gut?
+### Was lief weniger gut?
 
-Der Umfang von Sprint 1 war anfangs nicht klar: Auf dem Board lagen sechs Produktstorys mit insgesamt 19 Story Points. Dadurch war schwer zu erkennen, worauf wir uns zuerst konzentrieren wollten.
+Wir haben am Board nicht klar unterschieden, ob eine Story fertig geplant oder schon umgesetzt ist. Außerdem standen die Akzeptanzkriterien noch nicht direkt auf den Karten. Beim nächsten Durchsehen mussten wir deshalb erst klären, was bei den einzelnen Storys noch fehlt.
 
-Den Review und die Retrospektive haben wir am Ende der ersten Einheit nicht dokumentiert. Deshalb müssen wir beides zu Beginn von Sprint 2 nachholen.
+### Was ändern wir in Sprint 2?
 
-## Was ändern wir in Sprint 2?
-
-**1. Sprint Backlog gemeinsam prüfen.** Am Ende des Plannings prüfen wir, ob die ausgewählten Stories zum Sprintziel und zur verfügbaren Kapazität passen. Jede ausgewählte Story hat eine Schätzung, überprüfbare Akzeptanzkriterien und eine zuständige Person.
-
-**2. Die letzten 10 Minuten frei halten.** Wir reservieren sie für den Abschluss: Ergebnisse und offene Punkte im Review festhalten, das Board aktualisieren und prüfen, ob alle drei Personen mit einem eigenen Commit im Repository sichtbar sind.
-
-*Grundlage: Sprint-1-Planung und Arbeitsauftrag „Scrum-Projekt – Sprint 2“, Folien 2 bis 4 und 6.*
+1. **Karten vor dem Start prüfen.** Jede ausgewählte Story bekommt eine Schätzung, eine zuständige Person und überprüfbare Akzeptanzkriterien direkt in Trello.
+2. **Die letzten zehn Minuten für den Abschluss freihalten.** Wir aktualisieren das Board gemeinsam, halten das Review fest und schreiben dazu, was fertig geplant ist und was noch offen bleibt.
