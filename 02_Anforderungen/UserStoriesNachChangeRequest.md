@@ -30,11 +30,13 @@ Die folgenden Akzeptanzkriterien gelten für die Elternsprechtags-Demo. Unverän
 
 P-08 und P-15 bleiben in Sprint 2; ihre Akzeptanzkriterien ändern sich nicht.
 
-**Sprint 3: 17 SP** (P-03: 2, P-05: 13, P-12: 2). P-05 war bereits vor CR-01 mit Priorität **Could** für Sprint 3 eingeplant. P-03 und P-12 kamen durch die Verschiebung aus Sprint 2 dazu. Allee- und E-Ladeplätze bleiben zur Klärung im Product Backlog.
+**Sprint 3, Plan nach CR-01 am 10.12.2026: 17 SP.** P-03 (2 SP) und P-12 (2 SP) wurden aus Sprint 2 verschoben. P-05 (13 SP, Could) war bereits davor eingeplant. Allee- und Ladeplätze waren zu diesem Zeitpunkt noch im Product Backlog.
 
-## Product Backlog: Meldungen A und C
+**Sprint 3, Endstand am 17.12.2026: 9 SP.** In der Demo umgesetzt: P-03 (2 SP), P-12 (2 SP), P-16 (3 SP) und P-17 (2 SP). P-05 und P-14 bleiben im Product Backlog. Reale Freigaben für Allee- und Ladeplätze sind noch offen.
 
-Beide Storys bleiben im Product Backlog und zählen nicht zu den Sprint-Punkten.
+## User Storys zu Meldungen A und C
+
+Beide Storys wurden in Sprint 3 in der Demo umgesetzt und sind in den 9 SP enthalten.
 
 ### P-16 · Alleeplätze im Regelbetrieb anzeigen (Meldung A)
 

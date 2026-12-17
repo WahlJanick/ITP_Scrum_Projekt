@@ -16,7 +16,7 @@ Meldung B hat für Sprint 2 Vorrang: Die bestehende Karte erhält eine eigene Ve
 
 Die Meldungen Y (Zwischen-Demo) und Z (Barrierefreiheit) gelten zusätzlich. Die Demo am Ende von Sprint 2 zeigt denselben Ablauf aus Sicht der Direktion und der Eltern.
 
-Meldung A (18 Allee-Plätze, nur Mo–Do und nicht bei Veranstaltungen) kommt nicht in die Elternsprechtagsübersicht. Mit der Gemeinde sind eine faire Freigabe und Kontrolle ohne Kennzeichenspeicherung zu klären. Meldung D (vier E-Ladeplätze) bleibt zur Klärung im Product Backlog: Regeln zur Ladedauer, Freigabe und Auswirkung auf Standardplätze sind offen.
+Meldung A (18 Allee-Plätze, nur Mo–Do und nicht bei Veranstaltungen) kommt nicht in die Elternsprechtagsübersicht. Mit der Gemeinde sind eine faire Freigabe und Kontrolle ohne Kennzeichenspeicherung zu klären. Meldung D (vier E-Ladeplätze; auf der Reviewfolie C) blieb am 10.12. zunächst zur Klärung im Product Backlog: Regeln zur Ladedauer, Freigabe und Auswirkung auf Standardplätze sind offen.
 
 ## Betroffene Stories und Akzeptanzkriterien
 
@@ -48,7 +48,9 @@ Die Story Points stammen aus der Schätzung auf dem Trello-Board. Für Sprint 2 
 
 **Sprint 2: 16 SP** (P-08: 5, P-09: 5, P-10: 2, P-11: 3, P-15: 1). Davon entfallen **10 SP** auf die drei durch CR-01 geänderten Stories P-09 bis P-11.
 
-**Sprint 3: 17 SP** (P-03: 2, P-05: 13, P-12: 2). P-05 war bereits vor CR-01 mit Priorität **Could** für Sprint 3 eingeplant. P-03 und P-12 kamen durch die Verschiebung aus Sprint 2 dazu. Allee- und E-Ladeplätze bleiben zur Klärung im Product Backlog.
+**Sprint 3, Plan nach CR-01 am 10.12.2026: 17 SP.** P-03 (2 SP) und P-12 (2 SP) wurden aus Sprint 2 verschoben. P-05 (13 SP, Could) war bereits davor eingeplant. Allee- und Ladeplätze waren zu diesem Zeitpunkt noch im Product Backlog.
+
+**Sprint 3, Endstand am 17.12.2026: 9 SP.** In der Demo umgesetzt: P-03 (2 SP), P-12 (2 SP), P-16 (3 SP) und P-17 (2 SP). P-05 und P-14 bleiben im Product Backlog. Reale Freigaben für Allee- und Ladeplätze sind noch offen.
 
 ## Kapazität, Board und Review
 
