@@ -31,3 +31,33 @@ Die folgenden Akzeptanzkriterien gelten für die Elternsprechtags-Demo. Unverän
 P-08 und P-15 bleiben in Sprint 2; ihre Akzeptanzkriterien ändern sich nicht.
 
 **Sprint 3: 17 SP** (P-03: 2, P-05: 13, P-12: 2). P-05 war bereits vor CR-01 mit Priorität **Could** für Sprint 3 eingeplant. P-03 und P-12 kamen durch die Verschiebung aus Sprint 2 dazu. Allee- und E-Ladeplätze bleiben zur Klärung im Product Backlog.
+
+## Product Backlog: Meldungen A und C
+
+Beide Storys bleiben im Product Backlog und zählen nicht zu den Sprint-Punkten.
+
+### P-16 · Alleeplätze im Regelbetrieb anzeigen (Meldung A)
+
+**Priorität:** Should · **Story Points:** 3
+
+Als Person, die zur HTL fährt, möchte ich sehen, wann ich die Parkplätze in der Allee nutzen darf, damit ich nicht zu einer gesperrten Zeit hinfahre.
+
+**Akzeptanzkriterien:**
+
+- Nach Freigabe durch die Gemeinde werden die 18 Alleeplätze in Karte und Textliste nur von Montag bis Donnerstag im regulären Schulbetrieb als Parkoption angezeigt.
+- Freitag bis Sonntag und während Veranstaltungen wird die Allee nicht als Parkoption angeboten. Der Ausschluss beim Elternsprechtag ist bereits in P-11 festgehalten.
+- Die Darstellung der Parkregeln funktioniert ohne Kennzeichenerfassung. Die Gemeinde muss Freigabe und Kontrolle noch klären.
+
+### P-17 · E-Ladeplätze erkennen (Meldung C laut Reviewfolie)
+
+**Priorität:** Could · **Story Points:** 2
+
+Als Person mit E-Auto möchte ich die Ladeplätze und ihre Nutzungsregeln sehen, damit ich weiß, wo und unter welchen Bedingungen ich laden darf.
+
+**Akzeptanzkriterien:**
+
+- Sobald die vier Ladeplätze freigegeben sind, sind sie auf der Karte und in der Textliste als Ladeplätze gekennzeichnet.
+- Die Übersicht zeigt die bestätigten Nutzungsregeln, insbesondere berechtigte Nutzer:innen und maximale Ladedauer. Unbestätigte Regeln werden nicht als gültig angezeigt.
+- Flächen, die als Ladeplätze reserviert sind, werden im entsprechenden Zeitraum nicht gleichzeitig als reguläre Parkplätze angezeigt.
+
+*Die Reviewfolie nennt die Ladestationen Meldung C; in der bisherigen CR-01-Dokumentation stehen sie als Meldung D. Beide Verweise beziehen sich hier auf die vier Ladeplätze.*

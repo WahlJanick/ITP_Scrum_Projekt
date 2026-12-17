@@ -1,12 +1,12 @@
 # HTL-Parken: Sprint Review – Sprint 1
 
-### Was ist fertig?
+### Welche User Stories wurden in der Demo umgesetzt?
 
 Unser Ziel war, die Grundlagen für HTL-Parken zu schaffen. Wir haben das Trello-Board und das GitHub-Repository eingerichtet, 15 User Stories gesammelt und priorisiert und eine Definition of Done festgehalten.
 
-Für Sprint 1 sind sechs User Stories und das GitHub-/Trello-Setup dokumentiert: **19 SP für die Stories + 1 SP für das Setup = 20 SP**. Das Ergebnis ist ein Planungsstand mit einer simulierten Demo, keine fertige Website.
+In der simulierten Demo für den regulären Schulbetrieb haben wir **P-01, P-02, P-04, P-06, P-07 und P-13** gezeigt. Diese sechs Storys ergeben **19 SP**. Das Einrichten von GitHub und Trello war eine separate Aufgabe (**1 SP**); damit hat Sprint 1 insgesamt **20 SP**. Eine produktive Website war nicht Teil des Ergebnisses.
 
-|Story|Was wir geplant haben|
+| User Story | Ergebnis in der Demo |
 |-|-|
 |P-01|Karte mit erlaubten Parkflächen|
 |P-02|Parkregeln für die gewählte Ankunftszeit|

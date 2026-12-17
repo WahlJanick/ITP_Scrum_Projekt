@@ -2,11 +2,11 @@
 
 **10.12.2026 · Fiktive Projektdemo**
 
-## Was haben wir umgesetzt?
+## Welche User Stories wurden in der Demo umgesetzt?
 
-Wir haben die bestehende Parkplatzkarte um eine eigene Übersicht für den Elternsprechtag im Jänner ergänzt. Die Direktion kann den Link für die Einladung kopieren. Eltern kommen damit am Handy direkt zu den Parkhinweisen, ohne sich anzumelden.
+In Sprint 2 haben wir **P-08, P-09, P-10, P-11 und P-15** in der Demo umgesetzt. Die bestehende Parkplatzkarte wurde um eine eigene Übersicht für den Elternsprechtag im Jänner ergänzt. Die Direktion kann den Link für die Einladung kopieren. Eltern sehen die Parkhinweise am Handy ohne Anmeldung.
 
-| Story | Ergebnis in der Demo | SP |
+| User Story | Ergebnis in der Demo | SP |
 | --- | --- | ---: |
 | P-08 | Gesperrte Flächen sind beschriftet und werden erst nach Ende der Sperre wieder nach den normalen Regeln angezeigt. | 5 |
 | P-09 | Die Sonderregeln erscheinen nur während des eingestellten Veranstaltungszeitraums. | 5 |
